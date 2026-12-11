@@ -27,7 +27,7 @@ const SOCIAL = [
 /* ---------- Demo reel ----------
    Plays automatically, muted and looping, at the top of Projects. */
 
-const REEL = "https://www.youtube.com/watch?v=E7TyR8BJIfg";
+const REEL = "https://www.youtube.com/watch?v=LjOzTtPVE-g";
 
 
 /* ---------- Projects ----------
@@ -35,6 +35,7 @@ const REEL = "https://www.youtube.com/watch?v=E7TyR8BJIfg";
    copying one line; the title appears when someone hovers over it. */
 
 const PROJECTS = [
+  { title: "TITLE TBD", youtube: "https://youtu.be/TrXeWgI0w7c" },
   { title: "Blood and Ash Trailer", youtube: "https://youtu.be/bQ8Ka11HBqk" },
   { title: "Bodacious",             youtube: "https://youtu.be/ARXyO38aNAg" },
   { title: "Whiskey Priest",        youtube: "https://youtu.be/TDgXP2ldb_E" },
